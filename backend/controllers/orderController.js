@@ -1,5 +1,5 @@
 const order = require("../models/order-model");
-
+const Book = require("../models/book-model");
 const createOrder = async (req, res) => {
   try {
     const { items } = req.body;
@@ -9,7 +9,7 @@ const createOrder = async (req, res) => {
     let total = 0;
     const verifiedItems = [];
     for (const item of items) {
-      const book = await Books_per_page.findById(item.bookId);
+      const book = await Book.findById(item.bookId);
       if (!book || !Number.isInteger(item.quantity) || item.quantity <= 0) {
         return res.status(400).json({ message: "invalid cart" });
       }
