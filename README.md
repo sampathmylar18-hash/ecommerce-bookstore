@@ -1,4 +1,4 @@
-# Sammyy's Comicstore
+# Sammyy's Bookstore
 
 A full-stack e-commerce web app for browsing and ordering books, with user accounts, an admin dashboard, and order history.
 
