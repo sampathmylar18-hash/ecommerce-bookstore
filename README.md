@@ -5,9 +5,9 @@ A full-stack e-commerce web app for browsing and ordering books, with user accou
 **Live demo:** [https://ecommerce-bookstore-0ul7.onrender.com](https://sammyys-comicstore.onrender.com/)
 *(Hosted on Render's free tier, so the first load can take about 30 seconds while the server wakes up.)*
 
-![Home page](screenshots/home.png)
-![Book page](screenshots/book.png)
-![Admin dashboard](screenshots/admin.png)
+![Home page](images/HomePage.png)
+![Login page](images/Login.png)
+![Admin dashboard](images/Admin.png)
 
 ## Features
 
