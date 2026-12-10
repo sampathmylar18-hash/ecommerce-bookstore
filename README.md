@@ -12,11 +12,12 @@ A full-stack e-commerce web app for browsing and ordering books, with user accou
 ## Features
 
 - **Browse and search** books, with a featured section and live title search
-- **Book detail pages** with price, author, category, and description
+- **Book detail pages** with title, author, price, stock and description
 - **Shopping cart** that persists in the browser
 - **Checkout and order history**: place an order and view it later under "My Orders"
 - **Authentication** with JWT (7-day tokens) and bcrypt-hashed passwords
 - **Role-based access**: admins can add, edit, and delete books and view all orders; regular users cannot
+- **pagination** browse multiple books with multiple pages
 - **Admin dashboard** for managing the catalog
 
 ## Tech Stack
