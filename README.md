@@ -10,7 +10,7 @@ A full-stack e-commerce web app for browsing and ordering books, with user accou
 </p>
 <p align="center">
   <img src="images/Login.png" width="355" alt="loginpage">
-  <img src="images/Admin.png" width="355" alt="adminpage">
+  <img src="images/Admin.png" width="100%" alt="adminpage">
 </p>
 
 ## Features
